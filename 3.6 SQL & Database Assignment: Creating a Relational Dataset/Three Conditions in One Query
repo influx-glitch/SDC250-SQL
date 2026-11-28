@@ -1,0 +1,6 @@
+SELECT title, publication_year, pages
+FROM books
+WHERE publication_year > 1940
+  AND pages < 400
+  AND genre_id <> 7
+ORDER BY publication_year;
