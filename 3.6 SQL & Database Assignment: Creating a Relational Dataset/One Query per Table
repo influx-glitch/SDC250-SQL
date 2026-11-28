@@ -1,0 +1,12 @@
+SELECT author_name, country
+FROM authors
+WHERE country = 'United Kingdom';
+
+SELECT genre_name
+FROM genres
+ORDER BY genre_name;
+
+SELECT title, publication_year
+FROM books
+WHERE publication_year > 1980
+ORDER BY publication_year;
