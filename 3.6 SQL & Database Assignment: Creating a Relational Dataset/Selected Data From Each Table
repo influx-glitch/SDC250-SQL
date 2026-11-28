@@ -1,0 +1,5 @@
+SELECT 'authors' AS source_table, author_name AS value FROM authors WHERE country = 'United Kingdom'
+UNION ALL
+SELECT 'genres', genre_name FROM genres WHERE genre_id <= 3
+UNION ALL
+SELECT 'books', title FROM books WHERE publication_year > 1980;
