@@ -1,0 +1,4 @@
+SELECT e.expedition_name, s.species_name
+FROM expedition_tracking e
+FULL OUTER JOIN sighting_tracking s ON e.expedition_id = s.expedition_id
+WHERE e.expedition_id IS NULL OR s.sighting_id IS NULL;
