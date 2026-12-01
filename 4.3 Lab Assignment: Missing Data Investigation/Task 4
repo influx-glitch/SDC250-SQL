@@ -1,0 +1,4 @@
+SELECT s.sighting_id, s.expedition_id, s.species_name, s.risk_level
+FROM sighting_tracking s
+LEFT JOIN expedition_tracking e ON s.expedition_id = e.expedition_id
+WHERE e.expedition_id IS NULL;
