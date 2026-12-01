@@ -1,0 +1,4 @@
+SELECT e.expedition_name, e.zone, s.species_name
+FROM expedition_tracking e
+LEFT JOIN sighting_tracking s ON e.expedition_id = s.expedition_id
+ORDER BY e.expedition_name;
