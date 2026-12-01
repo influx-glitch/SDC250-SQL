@@ -1,0 +1,5 @@
+SELECT e.expedition_name, e.vessel_name, s.species_name, s.depth_meters
+FROM expeditions e
+INNER JOIN expedition_sightings s ON e.expedition_id = s.expedition_id
+WHERE s.depth_meters > 50
+ORDER BY s.depth_meters DESC;
