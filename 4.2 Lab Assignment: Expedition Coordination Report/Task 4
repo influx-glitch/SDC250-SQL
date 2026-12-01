@@ -1,0 +1,4 @@
+SELECT e.expedition_name, e.zone, s.species_name, s.depth_meters
+FROM expeditions e
+INNER JOIN expedition_sightings s ON e.expedition_id = s.expedition_id
+ORDER BY e.zone;
