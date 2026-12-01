@@ -1,0 +1,10 @@
+SELECT e.expedition_name,
+       e.zone,
+       e.lead_researcher,
+       COUNT(*) AS total_sightings,
+       SUM(s.count_seen) AS total_animals,
+       SUM(CASE WHEN s.risk_level = 'High' THEN 1 ELSE 0 END) AS high_risk_sightings
+FROM expeditions e
+INNER JOIN expedition_sightings s ON e.expedition_id = s.expedition_id
+GROUP BY e.expedition_name, e.zone, e.lead_researcher
+ORDER BY high_risk_sightings DESC, total_animals DESC;
