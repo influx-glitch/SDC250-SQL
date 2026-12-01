@@ -1,0 +1,45 @@
+--Create Expedition Table
+
+CREATE TABLE expeditions (
+    expedition_id SERIAL PRIMARY KEY,
+    expedition_name TEXT,
+    zone TEXT,
+    lead_researcher TEXT,
+    vessel_name TEXT,
+    expedition_status TEXT
+);
+
+--Add Expedition Data
+INSERT INTO expeditions (expedition_name, zone, lead_researcher, vessel_name, expedition_status) VALUES
+('Reef Recovery Survey', 'Zone A', 'Lopez', 'Current Runner', 'Completed'),
+('Deep Current Mapping', 'Zone C', 'Patel', 'Blue Horizon', 'Completed'),
+('Coastal Habitat Review', 'Zone B', 'Nguyen', 'Tide Seeker', 'Completed'),
+('Open Water Scan', 'Zone D', 'Jackson', 'Wave Scout', 'In Progress'),
+('Trench Signal Review', 'Zone E', 'Nguyen', 'Deep Echo', 'Completed'),
+('Nesting Ground Watch', 'Zone F', 'Patel', 'Shoreline One', 'Completed');
+
+--Create Expedition Sightings Table
+CREATE TABLE expedition_sightings (
+    sighting_id SERIAL PRIMARY KEY,
+    expedition_id INT REFERENCES expeditions(expedition_id),
+    species_name TEXT,
+    count_seen INT,
+    depth_meters INT,
+    behavior TEXT,
+    risk_level TEXT
+);
+
+--Add Sightings Data
+INSERT INTO expedition_sightings (expedition_id, species_name, count_seen, depth_meters, behavior, risk_level) VALUES
+(1, 'Green Sea Turtle', 5, 18, 'Grazing', 'Medium'),
+(1, 'Clownfish', 18, 12, 'Sheltering', 'Low'),
+(2, 'Hammerhead Shark', 2, 85, 'Cruising', 'High'),
+(2, 'Barracuda', 4, 48, 'Hunting', 'Medium'),
+(3, 'Manta Ray', 3, 40, 'Feeding', 'Medium'),
+(3, 'Manatee', 2, 10, 'Resting', 'High'),
+(4, 'Jellyfish Bloom', 30, 16, 'Drifting', 'Medium'),
+(4, 'Reef Shark', 3, 65, 'Cruising', 'Medium'),
+(5, 'Giant Squid', 1, 340, 'Hiding', 'High'),
+(5, 'Lanternfish', 20, 220, 'Schooling', 'Low'),
+(6, 'Sea Turtle Hatchlings', 18, 3, 'Emerging', 'High'),
+(6, 'Sea Turtle Nesting Pair', 2, 6, 'Nesting', 'High');
