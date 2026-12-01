@@ -1,0 +1,4 @@
+SELECT e.expedition_name, s.species_name, s.count_seen, s.risk_level
+FROM expeditions e
+INNER JOIN expedition_sightings s ON e.expedition_id = s.expedition_id
+WHERE s.risk_level = 'High';
