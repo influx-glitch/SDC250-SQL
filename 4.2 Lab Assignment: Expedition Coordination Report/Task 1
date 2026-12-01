@@ -1,0 +1,4 @@
+SELECT e.expedition_name, s.species_name
+FROM expeditions e
+INNER JOIN expedition_sightings s ON e.expedition_id = s.expedition_id
+ORDER BY e.expedition_name;
