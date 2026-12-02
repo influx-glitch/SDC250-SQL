@@ -1,0 +1,8 @@
+    title,
+    pages
+FROM books
+WHERE pages > (
+    SELECT AVG(pages)
+    FROM books
+)
+ORDER BY pages DESC;
