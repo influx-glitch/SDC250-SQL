@@ -1,0 +1,8 @@
+SELECT genre,
+       COUNT(*) AS game_count,
+       SUM(hours_played) AS total_hours
+FROM favorite_games
+WHERE hours_played >= 10
+GROUP BY genre
+HAVING COUNT(*) >= 2
+ORDER BY total_hours DESC;
