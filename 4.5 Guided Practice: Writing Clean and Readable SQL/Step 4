@@ -1,0 +1,1 @@
+select genre,count(*) as game_count,avg(hours_played) as average_hours,max(hours_played) as most_hours from favorite_games where hours_played > 20 and genre != 'Sports' group by genre having avg(hours_played) > 50 order by average_hours desc;  
