@@ -1,0 +1,1 @@
+SELECT title,genre,hours_played FROM favorite_games WHERE hours_played > 150 ORDER BY genre;
