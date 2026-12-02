@@ -1,0 +1,7 @@
+SELECT * FROM favorite_games;
+
+SELECT genre FROM favorite_games;
+
+SELECT DISTINCT genre, FROM favorite_games;
+
+SELECT DISTINCT genre, hours_played FROM favorite_games;
