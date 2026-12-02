@@ -1,0 +1,12 @@
+--Step 1
+SELECT AVG(hours_played) FROM favorite_games;
+
+--Step 2
+SELECT title, hours_played
+FROM favorite_games
+WHERE hours_played > (SELECT AVG(hours_played) FROM favorite_games);   
+
+--Step 3
+SELECT title
+FROM favorite_games
+WHERE hours_played = (SELECT MAX(hours_played) FROM favorite_games);  
