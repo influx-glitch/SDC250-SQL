@@ -1,0 +1,4 @@
+SELECT DISTINCT
+    author_id,
+    genre_id
+FROM books;
