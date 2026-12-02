@@ -1,0 +1,14 @@
+--Step 1
+SELECT title, genre, hours_played FROM favorite_games;
+
+--Step 2
+SELECT title, genre, hours_played FROM favorite_games
+ORDER BY genre;
+
+--Step 3
+SELECT title, genre, hours_played FROM favorite_games
+ORDER BY genre;
+
+--Step 4
+SELECT title, genre, hours_played FROM favorite_games
+ORDER BY genre ASC, hours_played DESC;
