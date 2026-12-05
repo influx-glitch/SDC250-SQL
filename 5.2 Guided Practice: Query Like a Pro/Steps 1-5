@@ -1,0 +1,38 @@
+--Explore the data
+SELECT * FROM favorite_games;
+
+
+--Unique Genres
+SELECT DISTINCT
+    genre
+FROM favorite_games;
+
+
+---Sort by Hours, then Title
+SELECT
+    title,
+    genre,
+    hours_played
+FROM favorite_games
+ORDER BY
+    hours_played DESC,
+    title ASC;
+
+
+--Top 5 Longest Played
+SELECT
+    title,
+    hours_played
+FROM favorite_games
+ORDER BY
+    hours_played DESC,
+    title ASC
+LIMIT 5;
+
+
+--Combine Techniques
+SELECT DISTINCT
+    genre
+FROM favorite_games
+ORDER BY genre ASC
+LIMIT 3;
