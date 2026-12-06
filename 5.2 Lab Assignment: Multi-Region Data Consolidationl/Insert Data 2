@@ -1,0 +1,6 @@
+INSERT INTO west_region_sightings (species_name, region, zone, count_seen, risk_level, reported_by) VALUES
+('Hammerhead Shark', 'West', 'Zone C', 2, 'High', 'Patel'),
+('Barracuda', 'West', 'Zone C', 4, 'Medium', 'Jackson'),
+('Reef Shark', 'West', 'Zone D', 3, 'Medium', 'Nguyen'),
+('Giant Squid', 'West', 'Zone E', 1, 'High', 'Nguyen'),
+('Lanternfish', 'West', 'Zone E', 20, 'Low', 'Lopez');
