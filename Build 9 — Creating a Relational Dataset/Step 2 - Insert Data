@@ -1,0 +1,42 @@
+INSERT INTO developers (developer_id, developer_name, country)
+VALUES
+    (1,  'FromSoftware',    'Japan'),
+    (2,  'Mojang',          'Sweden'),
+    (3,  'CD Projekt Red',  'Poland'),
+    (4,  'Bethesda',        'USA'),
+    (5,  'Riot Games',      'USA'),
+    (6,  'Valve',           'USA'),
+    (7,  'Rockstar Games',  'USA'),
+    (8,  'Nintendo',        'Japan'),
+    (9,  'Epic Games',      'USA'),
+    (10, 'Supergiant Games','USA');
+
+INSERT INTO genres (genre_id, genre_name)
+VALUES
+    (1,  'RPG'),
+    (2,  'Sandbox'),
+    (3,  'Shooter'),
+    (4,  'MOBA'),
+    (5,  'Open World'),
+    (6,  'Simulation'),
+    (7,  'Battle Royale'),
+    (8,  'Platformer'),
+    (9,  'Roguelike'),
+    (10, 'Sports');
+
+INSERT INTO games (game_id, title, release_year, hours_played, developer_id, genre_id)
+VALUES
+    (1,  'Elden Ring',            2022, 120, 1,  1),
+    (2,  'Dark Souls III',        2016, 145, 1,  1),
+    (3,  'Minecraft',             2011, 200, 2,  2),
+    (4,  'The Witcher 3',         2015, 180, 3,  1),
+    (5,  'Cyberpunk 2077',        2020, 130, 3,  1),
+    (6,  'Skyrim',                2011, 250, 4,  1),
+    (7,  'League of Legends',     2009, 300, 5,  4),
+    (8,  'Valorant',              2020, 110, 5,  3),
+    (9,  'Counter-Strike 2',      2023,  90, 6,  3),
+    (10, 'Red Dead Redemption 2', 2018, 190, 7,  5),
+    (11, 'GTA V',                 2013, 210, 7,  5),
+    (12, 'Animal Crossing',       2020, 175, 8,  6),
+    (13, 'Fortnite',              2017, 100, 9,  7),
+    (14, 'Hades',                 2020, 100, 10, 9);
