@@ -1,0 +1,9 @@
+CREATE TABLE west_region_sightings (
+    sighting_id SERIAL PRIMARY KEY,
+    species_name TEXT,
+    region TEXT,
+    zone TEXT,
+    count_seen INT,
+    risk_level TEXT,
+    reported_by TEXT
+);
