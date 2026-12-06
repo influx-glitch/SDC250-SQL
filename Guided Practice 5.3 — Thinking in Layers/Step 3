@@ -1,0 +1,10 @@
+SELECT
+    title,
+    genre,
+    hours_played
+FROM favorite_games
+WHERE hours_played > (
+        SELECT AVG(hours_played)
+        FROM favorite_games
+    )
+    AND genre = 'RPG';
