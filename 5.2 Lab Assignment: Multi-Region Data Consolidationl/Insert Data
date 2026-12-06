@@ -1,0 +1,6 @@
+INSERT INTO east_region_sightings (species_name, region, zone, count_seen, risk_level, reported_by) VALUES
+('Green Sea Turtle', 'East', 'Zone A', 5, 'Medium', 'Lopez'),
+('Dolphin Pod', 'East', 'Zone A', 12, 'Low', 'Lopez'),
+('Manta Ray', 'East', 'Zone B', 3, 'Medium', 'Nguyen'),
+('Manatee', 'East', 'Zone B', 2, 'High', 'Patel'),
+('Jellyfish Bloom', 'East', 'Zone D', 30, 'Medium', 'Jackson');
