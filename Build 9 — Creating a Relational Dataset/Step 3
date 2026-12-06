@@ -1,0 +1,3 @@
+SELECT * FROM developers;
+SELECT * FROM genres;
+SELECT * FROM games;
