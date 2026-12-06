@@ -1,0 +1,11 @@
+SELECT
+    fg.title,
+    fg.genre,
+    fg.hours_played
+FROM favorite_games AS fg
+WHERE fg.genre = 'RPG'
+    AND fg.hours_played > (
+        SELECT AVG(hours_played)
+        FROM favorite_games
+    )
+ORDER BY fg.hours_played DESC;
