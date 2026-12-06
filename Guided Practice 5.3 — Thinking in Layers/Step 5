@@ -1,0 +1,4 @@
+The inner query figures out the average hours for all the games and comes back with one number. 
+The outer query uses that number as a line of reference to select games with more hour than
+that number. With the WHERE filter, it only keeps games from the RPG genre that were played for more 
+hours than the average and sorts them from the most played to the least. 
