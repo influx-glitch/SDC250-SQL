@@ -1,0 +1,19 @@
+CREATE TABLE developers (
+    developer_id   INT PRIMARY KEY,
+    developer_name VARCHAR(50) NOT NULL,
+    country        VARCHAR(30)
+);
+
+CREATE TABLE genres (
+    genre_id   INT PRIMARY KEY,
+    genre_name VARCHAR(30) NOT NULL
+);
+
+CREATE TABLE games (
+    game_id        INT PRIMARY KEY,
+    title          VARCHAR(60) NOT NULL,
+    release_year   INT,
+    hours_played   INT,
+    developer_id   INT REFERENCES developers (developer_id),
+    genre_id       INT REFERENCES genres (genre_id)
+);
