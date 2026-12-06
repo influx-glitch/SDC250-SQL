@@ -1,0 +1,5 @@
+SELECT species_name, region, zone, count_seen, risk_level, reported_by
+FROM east_region_sightings
+UNION
+SELECT species_name, region, zone, count_seen, risk_level, reported_by
+FROM west_region_sightings;
