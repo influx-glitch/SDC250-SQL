@@ -1,0 +1,7 @@
+SELECT
+    rt.team_name,
+    pz.zone_name,
+    pz.habitat_type
+FROM research_teams AS rt
+CROSS JOIN priority_zones AS pz
+ORDER BY rt.team_name, pz.zone_name;
