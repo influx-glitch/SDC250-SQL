@@ -1,0 +1,60 @@
+--Teams Table
+CREATE TABLE research_teams (
+    team_id SERIAL PRIMARY KEY,
+    team_name TEXT,
+    specialty TEXT,
+    home_zone TEXT
+);
+
+
+--Research Team Data
+INSERT INTO research_teams (team_name, specialty, home_zone) VALUES
+('Reef Response Team', 'Coral and reef systems', 'Zone A'),
+('Deep Current Team', 'Deep-water observation', 'Zone E'),
+('Coastal Watch Team', 'Coastal habitat monitoring', 'Zone B'),
+('Predator Tracking Team', 'Large predator sightings', 'Zone C');
+
+
+--Priority Zones Table
+CREATE TABLE priority_zones (
+    zone_id SERIAL PRIMARY KEY,
+    zone_name TEXT,
+    habitat_type TEXT,
+    priority_level TEXT
+);
+
+
+--Priority Zone Data
+INSERT INTO priority_zones (zone_name, habitat_type, priority_level) VALUES
+('Zone A', 'Coral Reef', 'High'),
+('Zone B', 'Coastal Wetland', 'Medium'),
+('Zone C', 'Open Water', 'High'),
+('Zone D', 'Kelp Forest', 'Medium'),
+('Zone E', 'Deep Trench', 'High');
+
+
+--Final Observation Table
+CREATE TABLE final_observations (
+    observation_id SERIAL PRIMARY KEY,
+    species_name TEXT,
+    zone_name TEXT,
+    risk_level TEXT,
+    count_seen INT,
+    observation_type TEXT
+);
+
+
+--Final Observation Data
+INSERT INTO final_observations (species_name, zone_name, risk_level, count_seen, observation_type) VALUES
+('Green Sea Turtle', 'Zone A', 'Medium', 8, 'Routine'),
+('Clownfish', 'Zone A', 'Low', 18, 'Routine'),
+('Manta Ray', 'Zone B', 'Medium', 4, 'Routine'),
+('Manatee', 'Zone B', 'High', 2, 'Protected Species'),
+('Hammerhead Shark', 'Zone C', 'High', 3, 'Predator'),
+('Barracuda', 'Zone C', 'Medium', 6, 'Predator'),
+('Jellyfish Bloom', 'Zone D', 'Medium', 35, 'Population Surge'),
+('Octopus', 'Zone D', 'Low', 5, 'Routine'),
+('Giant Squid', 'Zone E', 'High', 1, 'Rare Sighting'),
+('Lanternfish', 'Zone E', 'Low', 22, 'Deep-Water Schooling');
+
+
