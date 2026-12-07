@@ -1,0 +1,7 @@
+SELECT species_name, region, zone, risk_level
+FROM east_region_sightings
+WHERE risk_level = 'High'
+UNION
+SELECT species_name, region, zone, risk_level
+FROM west_region_sightings
+WHERE risk_level = 'High';
