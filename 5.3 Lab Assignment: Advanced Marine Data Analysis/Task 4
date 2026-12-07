@@ -1,0 +1,9 @@
+SELECT
+    z1.zone_name AS zone_one,
+    z2.zone_name AS zone_two,
+    z1.priority_level
+FROM priority_zones AS z1
+INNER JOIN priority_zones AS z2
+    ON z1.priority_level = z2.priority_level
+    AND z1.zone_id < z2.zone_id
+ORDER BY z1.priority_level, z1.zone_name;
