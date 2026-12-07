@@ -1,0 +1,8 @@
+SELECT
+    rt.team_name,
+    pz.zone_name,
+    pz.priority_level
+FROM research_teams AS rt
+CROSS JOIN priority_zones AS pz
+WHERE pz.priority_level = 'High'
+ORDER BY rt.team_name, pz.zone_name;
