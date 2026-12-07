@@ -1,0 +1,9 @@
+SELECT
+    zone_name,
+    SUM(CASE WHEN risk_level = 'High'   THEN 1 ELSE 0 END) AS high_risk,
+    SUM(CASE WHEN risk_level = 'Medium' THEN 1 ELSE 0 END) AS medium_risk,
+    SUM(CASE WHEN risk_level = 'Low'    THEN 1 ELSE 0 END) AS low_risk,
+    COUNT(*) AS total_observations
+FROM final_observations
+GROUP BY zone_name
+ORDER BY zone_name;
