@@ -1,0 +1,6 @@
+SELECT
+    observation_type,
+    COUNT(*) AS total_observations
+FROM final_observations
+GROUP BY observation_type
+ORDER BY total_observations DESC, observation_type ASC;
