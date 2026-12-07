@@ -1,0 +1,6 @@
+SELECT
+    team_name,
+    zone_name
+FROM research_teams
+CROSS JOIN priority_zones
+WHERE zone_name = 'Zone D';
