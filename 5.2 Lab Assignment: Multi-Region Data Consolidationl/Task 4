@@ -1,0 +1,9 @@
+SELECT species_name, region, zone, risk_level, count_seen
+FROM east_region_sightings
+WHERE risk_level = 'High'
+    OR count_seen > 10
+UNION
+SELECT species_name, region, zone, risk_level, count_seen
+FROM west_region_sightings
+WHERE risk_level = 'High'
+    OR count_seen > 10;
