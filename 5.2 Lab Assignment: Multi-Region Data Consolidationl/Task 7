@@ -1,0 +1,13 @@
+SELECT
+    region,
+    COUNT(*) AS total_records,
+    SUM(count_seen) AS total_animals_seen
+FROM east_region_sightings
+GROUP BY region
+UNION
+SELECT
+    region,
+    COUNT(*) AS total_records,
+    SUM(count_seen) AS total_animals_seen
+FROM west_region_sightings
+GROUP BY region;
